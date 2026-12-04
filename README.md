@@ -56,6 +56,7 @@ Nano Banana is a powerful image-editing model known for consistent identity pres
 | 31 | Banana cosplay costume editing | "Let this person wear a Nano Banana cosplay costume." | https://linux.do/t/topic/901564 |
 | 32 | Minecraft-style cozy interior | "Minecraft style, high resolution, clear pixel details; a warm and cozy wooden cabin interior with rain-blurred windows, bookshelves, potted plants, and warm lights. A blocky character sits at a wooden desk playing on a computer. Use another image as the monitor content." | https://linux.do/t/topic/901564 |
 | 33 | Minecraft post-rain morning with reflections | "Minecraft style, ultra-high resolution. Third-person close-up: after morning rain, the character stands on a grassy plain looking upward; distant pixel forest and misty mountains are clear. Foreground puddles reflect sky colors and morning glow with realistic reflections. Overall soft, transparent lighting." | https://linux.do/t/topic/901564 |
+| 34 | White-background product photo (unrun template) | "Place this product on a clean pure-white background. Keep the exact product shape, label, logo, color, and proportions unchanged. Center it with a soft natural shadow." | https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos |
 
 ## Reproduction Notes
 
